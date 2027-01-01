@@ -13,7 +13,7 @@ services:
       - "caddy.reverse_proxy={{upstreams 8080}}"
 
   kiwix-updater:
-    image: ghcr.io/kiwix/kiwix-tools:3.8.2
+    image: ghcr.io/kiwix/kiwix-tools:4.0.0
     container_name: kiwix-updater
     restart: unless-stopped
     # 10:00 UTC = 02:00/03:00 Pacific on the 1st of Jan/Apr/Jul/Oct.
